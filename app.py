@@ -8,7 +8,7 @@ client = genai.Client()
 MODEL = "gemini-3.1-flash-lite"
 all_tags = sorted({t for row in df["tags"] for t in ast.literal_eval(row)})
 
-st.title("Manhwa Recommender")
+st.title("InkSeek")
 request = st.text_input("What do you want to read?")
 
 if st.button("Recommend") and request:
