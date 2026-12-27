@@ -1,6 +1,6 @@
-# Manhwa Recommender
+# InkSeek
 
-Type what you want to read, and AI suggests 10 manhwa.
+AI-powered manhwa recommender: type what you want to read and get 10 picks.
 
 ![App demo](demo.gif)
 
