@@ -17,7 +17,7 @@ Type what you want to read, and AI suggests 10 manhwa.
 1. Download the dataset and save it as `data.csv`
 2. `pip install pandas google-genai streamlit`
 3. `export GEMINI_API_KEY="your-key"`
-4. `python manhwa_summery.py`
+4. `python clean_data.py`
 5. `streamlit run app.py`
 
 ## What I learned
