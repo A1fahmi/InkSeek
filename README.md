@@ -2,7 +2,7 @@
 
 AI-powered manhwa recommender: type what you want to read and get 10 picks.
 
-![App demo](demo .gif)
+![App demo](demo.gif)
 
 ## How it works
 1. Gemini turns your request into tags
